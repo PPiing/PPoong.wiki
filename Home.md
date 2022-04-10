@@ -1,1 +1,3 @@
-Welcome to the PPoong wiki!
+# PingPong🏓
+
+Welcome to Ping - Pong wiki!
